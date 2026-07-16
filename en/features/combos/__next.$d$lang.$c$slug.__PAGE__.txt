@@ -1,0 +1,7 @@
+1:"$Sreact.fragment"
+2:I[81956,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/75c683cdc2b9c177.js"],"default"]
+3:I[22982,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/75c683cdc2b9c177.js"],"default"]
+4:I[97367,["/_next/static/chunks/ff1a16fafef87110.js","/_next/static/chunks/803a574de9eda7ae.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+0:{"buildId":"atk70YdxIbOjJZNcSlLN9","rsc":["$","$1","c",{"children":[["$","$L2",null,{"headings":[],"lang":"en","children":["$","$L3",null,{"content":"# Combos and cross-model fallback were removed\n\nAs of 2026-07-16, Tracen Router no longer supports model combos, Collab/Council routing, or automatic switching between providers/models.\n\nSend an explicit `provider/model`. If a rotation-eligible account fails, the Router may try another eligible account for that same provider/model. When all matching accounts are unavailable, select a different route explicitly in the client.\n\nLegacy Combo rows may remain in local storage for non-destructive compatibility, but they have no runtime routing authority.\n"}]}],[["$","script","script-0",{"src":"/_next/static/chunks/ff1a16fafef87110.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/75c683cdc2b9c177.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"loading":null,"isPartial":false}
+6:null
